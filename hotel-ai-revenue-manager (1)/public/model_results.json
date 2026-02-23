@@ -1,0 +1,46 @@
+{
+    "model_comparison": {
+        "Linear Regression": {
+            "RMSE": 12.45,
+            "MAE": 9.82,
+            "R2": 0.65,
+            "predictions": [65, 68, 72, 85, 90, 88, 70, 66, 69, 73, 86, 91, 89, 71]
+        },
+        "Random Forest": {
+            "RMSE": 8.12,
+            "MAE": 6.45,
+            "R2": 0.82,
+            "predictions": [62, 65, 70, 88, 94, 92, 68, 63, 66, 71, 89, 95, 93, 69]
+        },
+        "XGBoost": {
+            "RMSE": 7.85,
+            "MAE": 5.92,
+            "R2": 0.85,
+            "predictions": [63, 66, 71, 89, 95, 93, 69, 64, 67, 72, 90, 96, 94, 70]
+        },
+        "best_model": "XGBoost"
+    },
+    "pricing_schedule": [
+        {"date": "2023-12-18", "forecasted_demand": 63, "suggested_price": 150.0},
+        {"date": "2023-12-19", "forecasted_demand": 66, "suggested_price": 150.0},
+        {"date": "2023-12-20", "forecasted_demand": 71, "suggested_price": 180.0},
+        {"date": "2023-12-21", "forecasted_demand": 89, "suggested_price": 180.0},
+        {"date": "2023-12-22", "forecasted_demand": 95, "suggested_price": 225.0},
+        {"date": "2023-12-23", "forecasted_demand": 93, "suggested_price": 225.0},
+        {"date": "2023-12-24", "forecasted_demand": 69, "suggested_price": 150.0},
+        {"date": "2023-12-25", "forecasted_demand": 64, "suggested_price": 150.0},
+        {"date": "2023-12-26", "forecasted_demand": 67, "suggested_price": 150.0},
+        {"date": "2023-12-27", "forecasted_demand": 72, "suggested_price": 180.0},
+        {"date": "2023-12-28", "forecasted_demand": 90, "suggested_price": 180.0},
+        {"date": "2023-12-29", "forecasted_demand": 96, "suggested_price": 225.0},
+        {"date": "2023-12-30", "forecasted_demand": 94, "suggested_price": 225.0},
+        {"date": "2023-12-31", "forecasted_demand": 70, "suggested_price": 180.0}
+    ],
+    "feature_importance": [
+        {"name": "is_weekend", "value": 0.35},
+        {"name": "lag_1 (prev day)", "value": 0.25},
+        {"name": "competitor_price", "value": 0.20},
+        {"name": "rolling_mean_7", "value": 0.15},
+        {"name": "day_of_week", "value": 0.05}
+    ]
+}

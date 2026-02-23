@@ -1,0 +1,5 @@
+{
+  "name": "Hotel AI Revenue Manager",
+  "description": "A Generative AI-powered dashboard for hotel demand forecasting and dynamic pricing.",
+  "requestFramePermissions": []
+}
